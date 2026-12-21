@@ -1,0 +1,33 @@
+[package]
+name = "ferrum-navee"
+version = "0.1.0"
+edition = "2021"
+description = "Read-only NAVEE BLE diagnostics (Windows CLI and Android engine)"
+license = "MIT"
+
+[lib]
+crate-type = ["rlib", "cdylib"]
+
+[[bin]]
+name = "ferrum-navee"
+path = "src/main.rs"
+required-features = ["cli"]
+
+[features]
+default = ["cli"]
+cli = ["dep:btleplug", "dep:clap", "dep:futures", "dep:tokio"]
+jni = ["dep:jni"]
+
+[dependencies]
+anyhow = "1"
+btleplug = { version = "0.13.5", optional = true }
+chrono = { version = "0.4", features = ["serde"] }
+clap = { version = "4", features = ["derive"], optional = true }
+futures = { version = "0.3", optional = true }
+getrandom = "0.2"
+jni = { version = "0.21", optional = true }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+thiserror = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "sync", "time"], optional = true }

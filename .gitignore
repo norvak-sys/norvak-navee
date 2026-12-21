@@ -1,0 +1,38 @@
+# Rust build output
+/target/
+**/target/
+
+# Android / Gradle build output and local caches
+/android/.gradle/
+/android/.kotlin/
+/android/build/
+/android/app/build/
+/android/local.properties
+/android/dist/
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+*~
+
+# Secrets and local configuration
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+.env
+.env.local
+local.properties
+
+# Local diagnostic exports and logs
+/FERRUM_NAVEE_DIAGNOSTICS_*.json
+/session*.json
+*.log
+
+# Package artifacts
+*.apk
+*.aab

@@ -1,0 +1,74 @@
+{
+  "schema": "ferrum-navee/1",
+  "session_id": "2026-12-13T22:17:00Z-1a2b3c4d",
+  "started_at": "2026-12-13T22:17:00Z",
+  "source": "demo",
+  "app": {
+    "name": "FERRUM NAVEE",
+    "version": "0.1.0-alpha",
+    "os": "android",
+    "engine_version": "0.1.0"
+  },
+  "device": {
+    "name": "NAVEE \u2022\u2022\u2022\u2022",
+    "address_hash": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+    "rssi": -60
+  },
+  "scooter": {
+    "pid": "2529",
+    "model_guess": "XT5 Max",
+    "region": "DE",
+    "serial_masked": "T2529\u2022\u2022\u2022DE\u2022\u2022\u2022\u2022\u2022"
+  },
+  "firmware": {
+    "meter": "3023",
+    "bldc": "0013",
+    "bms": "3324",
+    "raw_hex": "3330323330303133333234",
+    "blocks": ["3023", "0013", "3324"]
+  },
+  "params": {
+    "drive_mode": 4,
+    "max_speed_param": 0,
+    "start_speed": 3,
+    "custom_limit": 22,
+    "custom_limit_on": true
+  },
+  "battery": {
+    "soc": 78,
+    "pack_mv": 39000,
+    "current_ma": 1200,
+    "soh": 97,
+    "temp_c": 21,
+    "cycles": 42
+  },
+  "live": {
+    "drive_mode": 4,
+    "fault_code": 0,
+    "soc": 78,
+    "range_km": 32,
+    "speed_kmh": 0.0
+  },
+  "frames": [
+    {
+      "t_ms": 100,
+      "dir": "tx",
+      "cmd": 116,
+      "hex": "55aa007473fefd"
+    },
+    {
+      "t_ms": 180,
+      "dir": "rx",
+      "cmd": 115,
+      "hex": "55aa00730d00333032333030313333333234d7fefd"
+    }
+  ],
+  "comm_errors": [
+    "0x72: keine Antwort innerhalb 3000 ms"
+  ],
+  "duration_ms": 4200,
+  "demo": true,
+  "notes": [
+    "SIMULIERT: synthetische Testdaten, kein Fahrzeug verbunden."
+  ]
+}
