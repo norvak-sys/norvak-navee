@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/norvak-sys/.github/main/profile/assets/norvak-banner.png" alt="NORVAK" width="100%">
+</p>
+
 # NORVAK NAVEE Diagnostics
 
 Inspect scooter firmware and battery reports over Bluetooth Low Energy, or replay a saved session offline. A shared Rust library powers the Windows CLI and the [Android app](android/README.md).
